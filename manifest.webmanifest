@@ -1,0 +1,9 @@
+{
+  "name": "YOUR CHARACTERS",
+  "short_name": "YOUR CHARACTERS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d1420",
+  "theme_color": "#111827",
+  "lang": "ja"
+}
